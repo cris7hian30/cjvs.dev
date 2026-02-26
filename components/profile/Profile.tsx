@@ -30,7 +30,7 @@ export const Profile = ({ homepage = false }: ProfileProps) => (
     <h1
       className={classNames(
         "font-semibold mb-2 tracking-wide text-slate-800 dark:text-slate-100 print:text-4xl",
-        homepage ? "text-6xl lg:text-7xl" : "text-5xl"
+        homepage ? "text-5xl lg:text-7xl" : "text-5xl"
       )}
     >
       {fullName}
@@ -38,7 +38,7 @@ export const Profile = ({ homepage = false }: ProfileProps) => (
     <h3
       className={classNames(
         "font-medium pl-2 print:pl-0 text-slate-500 dark:text-slate-300 tracking-wide print:text-2xl",
-        homepage ? "text-3xl lg:text-3xl" : "text-2xl"
+        homepage ? "text-2xl lg:text-3xl" : "text-2xl"
       )}
     >
       {jobTitle}

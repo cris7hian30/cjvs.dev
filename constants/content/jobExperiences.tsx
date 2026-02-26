@@ -2,14 +2,14 @@ import { JobExperienceProps } from "@/components/common/JobExperience";
 
 export const jobExperiences: JobExperienceProps[] = [
   {
-    image: "/images/work/df.webp",
+    image: "/images/work/sf.webp",
     jobTitle: "Senior Software Engineer",
-    companyName: "Digital@Femsa",
+    companyName: "SPIN",
     startDate: "Jun 2023",
     endDate: "now",
     location: "Monterrey, MX (Remote)",
     children:
-      "As a Software Engineer at Digital@Femsa, I am responsible for developing cross-functional solutions to ensure the efficient operation of the Spin Premia application. Utilizing React Native and TypeScript, along with native code implementation for iOS and Android, I create scalable, high-performance applications. I work directly on the Huawei project, adapting the application to the ecosystem without Google services, overcoming complex technical challenges. My collaborative approach with multidisciplinary teams has been key to developing large-scale products that enhance user experience and ensure the success of business initiatives.",
+      "As a Senior Software Engineer at SPIN, I contribute to the development of cross-functional solutions that support the company’s mobile application ecosystem. I primarily work with React Native and TypeScript, alongside native iOS and Android implementations, focusing on scalable, stable, and high-performance applications.\n\nI have driven improvements in development and release processes, promoting stronger alignment across teams and enabling more efficient delivery cycles. I also drove the implementation of a rapid update delivery solution that allows bug fixes and enhancements without relying on app store releases, reducing incident response time, operational overhead, and costs.\n\nAdditionally, I have supported the migration toward TurboModules to modernize native architecture, contributed to the creation of a security-focused framework, and worked on adapting applications to the Huawei ecosystem, addressing challenges related to the absence of Google services while ensuring stability and performance.",
   },
   {
     image: "/images/work/gc.webp",
@@ -19,7 +19,7 @@ export const jobExperiences: JobExperienceProps[] = [
     endDate: "Jun 2023",
     location: "Querétaro, MX",
     children:
-      "At Grupo Códice, a media agency with an Editorial Network, I worked on creating and maintaining websites using WordPress, PHP, JavaScript, and TypeScript. Additionally, I developed a cross-platform news application for Android and iOS using React Native, connected to the company's websites through custom RestAPI services. I also collaborated on improving user experience and optimizing site performance, utilizing technologies such as NextJS and NodeJS. During this time, I managed version control using GitHub, ensuring an efficient workflow and high-quality delivery.",
+      "At Grupo Códice, I contributed to the development of custom digital platforms within its editorial network. I built tailored web solutions using WordPress and modern frameworks such as Next.js and Astro, and led the development of a cross-platform mobile news application using React Native. I also designed and integrated internal APIs to connect web portals, mobile applications, and administrative systems, contributing to improved performance and operational efficiency.",
   },
   {
     image: "/images/work/cm.webp",
@@ -29,16 +29,16 @@ export const jobExperiences: JobExperienceProps[] = [
     endDate: "Oct 2020",
     location: "Celaya, MX ",
     children:
-      "At Grupo Condumex, I worked as a Full Stack Software Engineer, developing systems to optimize internal production lines. I used technologies such as NodeJS, MySQL, PHP, React, and TypeScript, along with RestAPI services. I collaborated with development teams across different plants to ensure system integration and efficiency, while also maintaining and updating existing platforms. During this time, I managed version control using GitHub, ensuring a coordinated and efficient workflow.",
+      "At Grupo Condumex, I developed internal systems to optimize production line operations. Working across frontend and backend technologies, I built and integrated solutions that improved process traceability and operational efficiency. I collaborated with teams across multiple plants to ensure system integration, maintainability, and continuous improvement of existing platforms.",
   },
   {
     image: "/images/work/md.webp",
     jobTitle: "JR. Software Engineer",
     companyName: "Mazda de Mexico",
-    startDate: "Ago 2018",
+    startDate: "Aug 2018",
     endDate: "Jan 2019",
     location: "Salamanca, MX ",
     children:
-      "At Mazda de México, I worked as a JR. Software Engineer, primarily focusing on improving the brand's website. During this time, I developed key modules such as the model selector and contact landing pages, using technologies like HTML, CSS, JavaScript, and Next.js. I also collaborated with the design team to implement visual improvements and optimize user experience, ensuring efficient performance in all updates made.",
+      "At Mazda de México, I supported the maintenance and enhancement of the company’s website. I developed key frontend modules such as the vehicle model selector and contact landing pages, collaborating with the design team to improve user experience and site performance.",
   },
 ];
