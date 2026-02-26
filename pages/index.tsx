@@ -9,7 +9,7 @@ const Homepage = () => {
     <PageWrapper className="flex flex-col items-center gap-12">
       <Profile homepage />
       <div className="lg:w-3/4 px-4 text-center">
-        <p className="text-xl">{statement}</p>
+        <p className="text-l lg:text-xl">{statement}</p>
       </div>
     </PageWrapper>
   );
