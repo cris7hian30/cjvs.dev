@@ -1,5 +1,6 @@
 import { CONTENT } from "@/constants/content";
 import { JobExperience } from "@/components/common/JobExperience";
+import { Tools } from "@/components/tools";
 import { ContentBlock } from "@/components/common/ContentBlock";
 
 const { certifications, education, jobExperiences } = CONTENT;
@@ -10,6 +11,9 @@ export const PastExperience = () => (
       {jobExperiences.map((position) => (
         <JobExperience key={position.companyName} {...position} />
       ))}
+    </ContentBlock>
+    <ContentBlock title="AI Tools">
+      <Tools />
     </ContentBlock>
     <ContentBlock title="Education">
       <JobExperience {...education} />
