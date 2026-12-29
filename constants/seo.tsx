@@ -1,9 +1,9 @@
 import type { NextSeoProps } from "next-seo";
 
 const BASE_URL = "https://cjvs.dev";
-const DEFAULT_TITLE = `Cristhian Valadez 🧑🏻‍💻 | Software Engineer 💻`;
+const DEFAULT_TITLE = `Cristhian Valadez | Senior React Native & Frontend Engineer`;
 const DEFAULT_DESCRIPTION =
-  "Software Engineer with 5 years of experience specialized in building user-centric products that deliver real value by leveraging a wide range of technologies and skills, including (but not limited to) Javascript/Typescript, React Native, React, Next.js, SQL/No-SQL, and more.";
+  "Software Engineer with more than 8 years of experience building mobile apps and web platforms with React Native, TypeScript, React, and Next.js.";
 
 /**
  * Default SEO settings. These are the fallbacks if a `NextSeo` component is not

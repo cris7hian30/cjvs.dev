@@ -70,7 +70,12 @@ export const ContactModal = () => {
           <br />
           ✉️ Send me an email
           <br />
-          <b>cristian90.jesus &lt;at&gt; gmail &lt;dot&gt; com</b>
+          <a
+            href="mailto:cristian90.jesus@gmail.com"
+            className="font-bold underline"
+          >
+            cristian90.jesus@gmail.com
+          </a>
         </p>
       </div>
     </div>

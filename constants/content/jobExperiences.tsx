@@ -4,12 +4,12 @@ export const jobExperiences: JobExperienceProps[] = [
   {
     image: "/images/work/sf.webp",
     jobTitle: "Senior Software Engineer",
-    companyName: "SPIN",
+    companyName: "Spin (Digital@Femsa)",
     startDate: "Jun 2023",
     endDate: "now",
     location: "Monterrey, MX (Remote)",
     children:
-      "As a Senior Software Engineer at SPIN, I contribute to the development of cross-functional solutions that support the company’s mobile application ecosystem. I primarily work with React Native and TypeScript, alongside native iOS and Android implementations, focusing on scalable, stable, and high-performance applications.\n\nI have driven improvements in development and release processes, promoting stronger alignment across teams and enabling more efficient delivery cycles. I also drove the implementation of a rapid update delivery solution that allows bug fixes and enhancements without relying on app store releases, reducing incident response time, operational overhead, and costs.\n\nAdditionally, I have supported the migration toward TurboModules to modernize native architecture, contributed to the creation of a security-focused framework, and worked on adapting applications to the Huawei ecosystem, addressing challenges related to the absence of Google services while ensuring stability and performance.",
+      "I build cross-functional solutions for Spin’s mobile app ecosystem with React Native and TypeScript, alongside native iOS and Android code. I also work on server-side services and on internal web platforms built with Next.js and TypeScript.\n\nI drove the development of an in-house over-the-air (OTA) update service that ships fixes and improvements without an app store release, reducing incident response time and operational costs. I have also improved development and release processes.\n\nOn the native side, I supported the migration to TurboModules to modernize the native architecture, and adapted the apps to the Huawei ecosystem, solving for the absence of Google services.",
   },
   {
     image: "/images/work/gc.webp",

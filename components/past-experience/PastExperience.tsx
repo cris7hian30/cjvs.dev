@@ -2,7 +2,7 @@ import { CONTENT } from "@/constants/content";
 import { JobExperience } from "@/components/common/JobExperience";
 import { ContentBlock } from "@/components/common/ContentBlock";
 
-const { education, jobExperiences } = CONTENT;
+const { certifications, education, jobExperiences } = CONTENT;
 
 export const PastExperience = () => (
   <>
@@ -13,6 +13,13 @@ export const PastExperience = () => (
     </ContentBlock>
     <ContentBlock title="Education">
       <JobExperience {...education} />
+    </ContentBlock>
+    <ContentBlock title="Certificates">
+      <ul className="flex flex-col gap-2 lg:min-h-[8rem]">
+        {certifications.map((certification) => (
+          <li key={certification}>{certification}</li>
+        ))}
+      </ul>
     </ContentBlock>
   </>
 );
