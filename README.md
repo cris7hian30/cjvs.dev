@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-I am a Software Engineer with over 5 years of experience, specialized in creating user-centric products that deliver real value. I have experience in both frontend and backend development, with a focus on scalable, high-performance applications.
+I am a Software Engineer with more than 8 years of experience, specialized in creating user-centric products that deliver real value. I have experience in both frontend and backend development, with a focus on scalable, high-performance applications.
 
 ## 🌐 Socials:
 

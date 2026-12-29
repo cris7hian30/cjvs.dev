@@ -43,6 +43,6 @@ export const JobExperience = ({
         </span>
       </div>
     </div>
-    <p>{children}</p>
+    <p className="whitespace-pre-line">{children}</p>
   </div>
 );

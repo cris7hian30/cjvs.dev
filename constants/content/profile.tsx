@@ -1,28 +1,21 @@
 export const profile = {
   fullName: "Cristhian Valadez",
-  jobTitle: "Senior Frontend Engineer",
+  jobTitle: "Senior React Native & Frontend Engineer",
   statement: (
     <>
-      I am a Software Engineer with 7 years of experience primarily specialized in
-      frontend development for mobile applications and web platforms. My work focuses
-      on building scalable, stable, and high-performance digital products by combining
-      modern frontend architecture with strong engineering practices.
-      <br/>
-      <br/>
-      I have contributed to the evolution of mobile ecosystems and internal web
-      platforms, driving architectural modernization, release process improvements,
-      and technical initiatives that enhance performance, maintainability, and
-      operational efficiency. My experience spans cross-platform mobile development,
-      native integrations, API-driven architectures, and scalable web solutions.
-      <br/>
-      <br/>
-      <b>
-        TypeScript, React, React Native, Next.js, Mobile Architecture, API Integration,
-        SQL/NoSQL, AWS, Tailwind CSS, and modern frontend tooling.
-      </b>
+      I am a Software Engineer with more than 8 years of experience building
+      mobile applications and web platforms. I work mainly with React Native and
+      TypeScript, and I write native iOS and Android code when a product needs
+      it.
+      <br />
+      <br />
+      I currently work remotely on the mobile apps at Spin (Digital@Femsa),
+      where I drove an in-house over-the-air update service that ships fixes
+      without waiting for an app store release. I also use AI agents such as Claude and Cursor in my
+      development work.
     </>
   ),
   resumeStatement:
-    "Senior Frontend Engineer with 7 years of experience building scalable mobile and web platforms. Focused on modern architecture, product stability, and delivering high-performance digital solutions.",
+    "Senior React Native and Frontend Engineer with more than 8 years of experience building mobile and web platforms. Focused on modern architecture, product stability, and performance, and skilled in working with AI agents such as Claude and Cursor.",
   location: "Querétaro, MX",
 };

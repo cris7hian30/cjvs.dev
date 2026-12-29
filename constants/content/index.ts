@@ -5,6 +5,9 @@ import { education } from "./education";
 import { portfolioItems } from "./portfolioItems";
 import { socialLinks } from "./socialLinks";
 import { skills } from "./skills";
+import { toolGroups } from "./tools";
+import { services } from "./services";
+import { certifications } from "./certifications";
 
 const CONTENT = {
   ...profile,
@@ -13,6 +16,9 @@ const CONTENT = {
   portfolioItems,
   socialLinks,
   skills,
+  services,
+  toolGroups,
+  certifications,
 };
 
 export { LINKS, CONTENT };
