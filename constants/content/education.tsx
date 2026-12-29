@@ -4,7 +4,7 @@ export const education: JobExperienceProps = {
   image: "/images/work/uv.webp",
   jobTitle: "Software Engineering",
   companyName: "Universidad Virtual del Estado de Guanajuato",
-  startDate: "2021",
+  startDate: "2020",
   endDate: "2024",
   location: "Guanajuato, Mexico",
   children: "",
