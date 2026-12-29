@@ -9,7 +9,7 @@ export const jobExperiences: JobExperienceProps[] = [
     endDate: "now",
     location: "Monterrey, MX (Remote)",
     children:
-      "I build cross-functional solutions for Spin’s mobile app ecosystem with React Native and TypeScript, alongside native iOS and Android code. I also work on server-side services and on internal web platforms built with Next.js and TypeScript.\n\nI drove the development of an in-house over-the-air (OTA) update service that ships fixes and improvements without an app store release, reducing incident response time and operational costs. I have also improved development and release processes.\n\nOn the native side, I supported the migration to TurboModules to modernize the native architecture, and adapted the apps to the Huawei ecosystem, solving for the absence of Google services.",
+      "I build cross-functional solutions for Spin’s mobile app ecosystem with React Native and TypeScript, alongside native iOS and Android code. I also work on server-side services and on internal web platforms built with Next.js and TypeScript.\n\nI drove the development of an in-house over-the-air (OTA) update service that ships fixes and improvements without an app store release, reducing incident response time and operational costs. I have also improved development and release processes.\n\nI contributed to an in-house mobile application security framework, and developed a shared library of AI agent skills that gives teams across the company a common structure and format.\n\nOn the native side, I supported the migration to TurboModules to modernize the native architecture, and adapted the apps to the Huawei ecosystem, solving for the absence of Google services.",
   },
   {
     image: "/images/work/gc.webp",

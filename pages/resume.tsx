@@ -4,22 +4,21 @@ import { SkillTag } from "@/components/common/SkillTag";
 import { PastExperience } from "@/components/past-experience";
 import { Profile } from "@/components/profile";
 import { SocialLinks } from "@/components/social-links";
-import { CONTENT } from "@/constants/content";
-
-const { resumeStatement, skills: skillsObj } = CONTENT;
-
-const skills = Object.values(skillsObj);
+import { useContent } from "@/constants/content";
 
 const Resume = () => {
+  const { resumeStatement, skills: skillsObj, ui } = useContent();
+  const skills = Object.values(skillsObj);
+
   return (
     <PageWrapper className="flex flex-col lg:flex-row gap-8 relative">
       <div className="w-full lg:w-2/5 lg:min-h-screen">
         <div className="flex flex-col gap-12 print:gap-4 sticky top-12">
           <Profile />
-          <ContentBlock title="Statement">
+          <ContentBlock title={ui.statement}>
             <p>{resumeStatement}</p>
           </ContentBlock>
-          <ContentBlock title="Skills">
+          <ContentBlock title={ui.skills}>
             <p className="print:hidden flex flex-wrap gap-2">
               {skills.map((skill) => (
                 <SkillTag key={skill}>{skill}</SkillTag>

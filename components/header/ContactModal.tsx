@@ -1,8 +1,10 @@
+import { useContent } from "@/constants/content";
 import { classNames } from "@/utils/strings";
 import { motion, useSpring } from "framer-motion";
 import { MouseEventHandler, useEffect, useState } from "react";
 
 export const ContactModal = () => {
+  const { ui } = useContent();
   const [open, setOpen] = useState(false);
 
   const toggle = () => setOpen((prev) => !prev);
@@ -40,7 +42,7 @@ export const ContactModal = () => {
       onMouseMove={handleMouseMove}
       className={classNames(
         "fixed h-screen w-screen top-0 left-0 bg-white/30 dark:bg-black/30 backdrop-blur-md z-10 transition-all duration-500 overflow-hidden origin-bottom cursor-pointer",
-        open ? "scale-1" : "scale-0"
+        open ? "scale-1" : "scale-0",
       )}
       onKeyDown={() => {}}
     >
@@ -51,7 +53,7 @@ export const ContactModal = () => {
           y,
         }}
       >
-        close
+        {ui.close}
       </motion.span>
       <div
         onClick={(evt) => evt.stopPropagation()}
@@ -65,10 +67,10 @@ export const ContactModal = () => {
           ×
         </button>
         <p className="text-center">
-          Hi there 👋🏻
+          {ui.contactGreeting}
           <br />
           <br />
-          ✉️ Send me an email
+          ✉️ {ui.contactEmail}
           <br />
           <a
             href="mailto:cristian90.jesus@gmail.com"
