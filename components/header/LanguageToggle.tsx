@@ -11,8 +11,11 @@ export const LanguageToggle = () => {
   const current = router.locale === "es" ? "es" : "en";
   const next = current === "es" ? "en" : "es";
 
-  const switchLanguage = () =>
+  const switchLanguage = () => {
+    // Next.js reads this cookie before the browser language when opening "/"
+    document.cookie = `NEXT_LOCALE=${next}; path=/; max-age=31536000; samesite=lax`;
     router.push(router.asPath, undefined, { locale: next, scroll: false });
+  };
 
   return (
     <motion.button
