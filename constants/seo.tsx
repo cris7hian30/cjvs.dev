@@ -1,37 +1,47 @@
 import type { NextSeoProps } from "next-seo";
+import type { Content } from "./content/en";
 
-const BASE_URL = "https://cjvs.dev";
-const DEFAULT_TITLE = `Cristhian Valadez | Senior React Native & Frontend Engineer`;
-const DEFAULT_DESCRIPTION =
-  "Software Engineer with more than 8 years of experience building mobile apps and web platforms with React Native, TypeScript, React, and Next.js.";
+const BASE_URL = "https://www.cjvs.dev";
 
-/**
- * Default SEO settings. These are the fallbacks if a `NextSeo` component is not
- * found on the page. For all options, @see https://github.com/garmeeh/next-seo
- */
-export const DEFAULT_SEO: NextSeoProps = {
-  titleTemplate: DEFAULT_TITLE,
-  defaultTitle: DEFAULT_TITLE,
-  description: DEFAULT_DESCRIPTION,
-  openGraph: {
-    url: BASE_URL,
-    title: DEFAULT_TITLE,
-    description: DEFAULT_DESCRIPTION,
-    locale: "en-US",
-    images: [
-      {
-        // OG image paths must include the host in the URL
-        url: `${BASE_URL}/images/default-share.jpg`,
-        width: 1920,
-        height: 1080,
-        alt: "Cristhian Valadez",
-        type: "image/jpeg",
-      },
+export const getSeo = (
+  seo: Content["seo"],
+  locale: string,
+  pathname: string,
+): NextSeoProps => {
+  const path = pathname === "/" ? "" : pathname;
+  const enUrl = `${BASE_URL}${path}`;
+  const esUrl = `${BASE_URL}/es${path}`;
+  const url = locale === "es" ? esUrl : enUrl;
+
+  return {
+    title: seo.title,
+    description: seo.description,
+    canonical: url,
+    languageAlternates: [
+      { hrefLang: "en", href: enUrl },
+      { hrefLang: "es", href: esUrl },
+      { hrefLang: "x-default", href: enUrl },
     ],
-  },
-  twitter: {
-    handle: "@cris7hian30",
-    site: "@cris7hian30",
-    cardType: "summary_large_image",
-  },
+    openGraph: {
+      url,
+      title: seo.title,
+      description: seo.description,
+      locale: seo.ogLocale,
+      images: [
+        {
+          // OG image paths must include the host in the URL
+          url: `${BASE_URL}/images/default-share.jpg`,
+          width: 1920,
+          height: 1080,
+          alt: "Cristhian Valadez",
+          type: "image/jpeg",
+        },
+      ],
+    },
+    twitter: {
+      handle: "@cris7hian30",
+      site: "@cris7hian30",
+      cardType: "summary_large_image",
+    },
+  };
 };
