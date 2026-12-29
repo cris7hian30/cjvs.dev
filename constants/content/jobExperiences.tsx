@@ -5,7 +5,7 @@ export const jobExperiences: JobExperienceProps[] = [
     image: "/images/work/sf.webp",
     jobTitle: "Senior Software Engineer",
     companyName: "Spin (Digital@Femsa)",
-    startDate: "Jun 2023",
+    startDate: "Jul 2023",
     endDate: "now",
     location: "Monterrey, MX (Remote)",
     children:
